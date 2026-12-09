@@ -1,9 +1,15 @@
 {
-  "version": "0.5.113",
-  "url": "https://github.com/Legnatbird/velo-releases/releases/download/v0.5.113/Velo-0.5.113.exe",
-  "sha256": "8d5ea0a4bff510be6f4387a7729d3a4449772d6164f7aa76d5635d2e55703a3d",
-  "notes": "Primera version con canal de actualizaciones activo.",
-  "published": "2026-12-09T17:12:27Z",
+  "version": "0.5.114",
+  "url": "https://github.com/Legnatbird/velo-releases/releases/download/v0.5.114/Velo-0.5.114.exe",
+  "sha256": "b9c7dc1d7bda55c04f4fbe640bc70b83830d0fda0571e61caacd893f7d89d563",
+  "notes": "Segundo lanzamiento del feed: valida el ciclo completo de actualizacion.",
+  "published": "2026-12-09T17:21:41Z",
   "channel": "stable",
-  "signature": "HefJIbZgISNEZ9mfQKwneSjC/LYrvGQV5szgbaI8XEGd3djGKApJ6SsExSIcqbBld/5utFn06PmvX4EBQentBA=="
+  "delta": {
+    "from": "0.5.113",
+    "url": "https://github.com/Legnatbird/velo-releases/releases/download/v0.5.114/Velo-0.5.114.delta",
+    "sha256": "bb49cf09bfb32b920c085c97ffbf0b3416fc2a55210a3ae776b9fc20c07866d7",
+    "size": 19383283
+  },
+  "signature": "Nmp5RqkJh4V9YsznOm8HpLxOPFJvo/ln67QnEB/VpbOa+nuGUMms0m/u5ZSn1QuyOSn4VUBhRrq6htcVQEjjCQ=="
 }

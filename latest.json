@@ -1,0 +1,9 @@
+{
+  "version": "0.5.113",
+  "url": "https://github.com/Legnatbird/velo-releases/releases/download/v0.5.113/Velo-0.5.113.exe",
+  "sha256": "8d5ea0a4bff510be6f4387a7729d3a4449772d6164f7aa76d5635d2e55703a3d",
+  "notes": "Primera version con canal de actualizaciones activo.",
+  "published": "2026-12-09T17:12:27Z",
+  "channel": "stable",
+  "signature": "HefJIbZgISNEZ9mfQKwneSjC/LYrvGQV5szgbaI8XEGd3djGKApJ6SsExSIcqbBld/5utFn06PmvX4EBQentBA=="
+}

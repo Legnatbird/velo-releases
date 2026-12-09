@@ -1,16 +1,22 @@
 {
-  "version": "0.5.115",
-  "url": "https://github.com/Legnatbird/velo-releases/releases/download/v0.5.114/Velo-0.5.115.exe",
+  "version": "0.5.114",
+  "url": "https://github.com/Legnatbird/velo-releases/releases/download/v0.5.114/Velo-0.5.114.exe",
   "sha256": "8fb1ac5f05de3bb38a0ecdcc4693841865e84a8616f54bd485bc7a4430dc7fd3",
-  "notes": "Transport test (no delta).",
-  "published": "2026-12-09T18:08:54Z",
+  "notes": "Segundo lanzamiento del feed: valida el ciclo completo de actualizacion.",
+  "published": "2026-12-09T18:07:33Z",
   "channel": "stable",
+  "delta": {
+    "from": "0.5.113",
+    "url": "https://github.com/Legnatbird/velo-releases/releases/download/v0.5.114/Velo-0.5.114.delta",
+    "sha256": "e49e59c3c7fb41a09e3f351227e7c9e31696c154792b8dfe5e283a54ca66de18",
+    "size": 35670
+  },
   "files": [
     {
       "name": "velo-engine.exe",
-      "url": "https://github.com/Legnatbird/velo-releases/releases/download/v0.5.114/velo-engine-0.5.115.exe",
+      "url": "https://github.com/Legnatbird/velo-releases/releases/download/v0.5.114/velo-engine-0.5.114.exe",
       "sha256": "07ec790ce71a4f7756eaf86df8b998980ce9a725f4771b513301dcdd8ecece5a"
     }
   ],
-  "signature": "CX2HYeVGDV+jelQnedCg6jl5WDBbcMVsC/N/KeQKA4RdTVqvBy2YEALum9PUB3SxdSShFDsT6p4U5tRiJMHgAw=="
+  "signature": "35VddSv2C23HzK4HvmTZEn6pUNe2w33FyR8ql6baygXo7QZxfAzQJToXWwgTxk1/H4jCxf2tfgmfdVcCohHfBA=="
 }
